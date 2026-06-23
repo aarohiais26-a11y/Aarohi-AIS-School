@@ -1,0 +1,6 @@
+{
+  "name": "Aarohi AIS School",
+  "description": "Empowering Young Minds for a Bright Future. A modern, mobile-friendly School Management Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
